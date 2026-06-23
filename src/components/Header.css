@@ -1,0 +1,57 @@
+.amazon-navbar {
+  background: #131921;
+  padding: 15px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-logo a {
+  color: white;
+  text-decoration: none;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.nav-search {
+  flex: 1;
+  display: flex;
+  max-width: 600px;
+}
+
+.nav-search input {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  border-radius: 5px 0 0 5px;
+}
+
+.nav-search button {
+  background: #febd69;
+  border: none;
+  padding: 0 25px;
+  font-weight: bold;
+  border-radius: 0 5px 5px 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #febd69;
+}

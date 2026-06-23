@@ -1,0 +1,102 @@
+.home {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+
+  /* 🌄 Attractive Background */
+  background-image: url("https://images.unsplash.com/photo-1523275335684-37898b6baf30");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  position: relative;
+}
+
+/* DARK OVERLAY */
+.home::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 0;
+}
+
+/* ALL CONTENT ABOVE BACKGROUND */
+.hero,
+.section {
+  position: relative;
+  z-index: 1;
+  color: white;
+}
+
+/* HERO */
+.hero {
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-box {
+  background: rgba(255,255,255,0.12);
+  padding: 40px;
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+}
+
+.hero-box h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-box p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.hero-box button {
+  margin-top: 20px;
+  padding: 12px 28px;
+  background: #ffd814;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* SECTION */
+.section {
+  padding: 50px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 25px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.15);
+  padding: 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  color: white;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: rgba(255,255,255,0.25);
+}
+
+/* DARK SECTION */
+.dark {
+  background: rgba(0,0,0,0.3);
+}
